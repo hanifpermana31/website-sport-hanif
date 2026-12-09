@@ -1,0 +1,534 @@
+/* =========================================
+   RESET & PENGATURAN DASAR
+   ========================================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #f8fafc;
+    color: #1e293b;
+    line-height: 1.6;
+}
+
+/* =========================================
+   HEADER & NAVIGASI
+   ========================================= */
+header {
+    background-color: #ffffff;
+    padding: 16px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logo-icon {
+    font-size: 1.8rem;
+    background-color: #ffedd5;
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+}
+
+.logo h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: #0f172a;
+    letter-spacing: 0.5px;
+    line-height: 1.2;
+}
+
+.logo p {
+    font-size: 0.7rem;
+    font-weight: 700;
+    color: #64748b;
+    letter-spacing: 0.5px;
+}
+
+nav {
+    display: flex;
+    gap: 26px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #334155;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #f97316;
+}
+
+/* =========================================
+   KOMPONEN UMUM (SECTION, JUDUL, TOMBOL)
+   ========================================= */
+section {
+    padding: 75px 8%;
+}
+
+section h2 {
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0f172a;
+    margin-bottom: 10px;
+}
+
+.subjudul {
+    text-align: center;
+    color: #64748b;
+    max-width: 600px;
+    margin: 0 auto 45px auto;
+    font-size: 1rem;
+}
+
+.label {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1.2px;
+    margin-bottom: 14px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #f97316;
+    color: #ffffff;
+    padding: 12px 26px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #ea580c;
+    transform: translateY(-2px);
+}
+
+/* =========================================
+   BANNER UTAMA (HERO)
+   ========================================= */
+.hero {
+    background: linear-gradient(90deg, rgba(15, 23, 42, 0.92) 0%, rgba(15, 23, 42, 0.65) 100%),
+                url('gambar/sport-hanif.jpg') center/cover no-repeat;
+    min-height: 75vh;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+
+.hero-content {
+    max-width: 620px;
+}
+
+.hero .label {
+    background-color: #f97316;
+    color: #ffffff;
+    padding: 6px 14px;
+    border-radius: 6px;
+}
+
+.hero h1 {
+    font-size: 3.6rem;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1.1;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
+}
+
+.hero h1 span {
+    color: #f97316;
+}
+
+.hero p {
+    color: #e2e8f0;
+    font-size: 1.05rem;
+    margin-bottom: 30px;
+}
+
+/* =========================================
+   LAYANAN (.menu-layanan)
+   ========================================= */
+.menu-layanan {
+    background-color: #f8fafc;
+}
+
+.layanan-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 24px;
+}
+
+.layanan-card {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 32px 22px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.layanan-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+}
+
+.layanan-card .icon {
+    font-size: 2rem;
+    background-color: #f97316;
+    color: #ffffff;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 12px;
+    margin: 0 auto 20px auto;
+}
+
+.layanan-card h3 {
+    font-size: 1.15rem;
+    color: #0f172a;
+    margin-bottom: 10px;
+    font-weight: 700;
+}
+
+.layanan-card p {
+    font-size: 0.9rem;
+    color: #64748b;
+    margin-bottom: 18px;
+}
+
+.layanan-card a {
+    color: #f97316;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.88rem;
+}
+
+.layanan-card a:hover {
+    text-decoration: underline;
+}
+
+/* =========================================
+   PROFIL (.profil)
+   ========================================= */
+.profil {
+    background-color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+.profil-image {
+    flex: 1;
+}
+
+.profil-image img {
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    border-radius: 14px;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.1);
+}
+
+.profil-text {
+    flex: 1;
+}
+
+.profil-text .label {
+    color: #f97316;
+    margin-bottom: 8px;
+}
+
+.profil-text h2 {
+    text-align: left;
+    margin-bottom: 18px;
+}
+
+.profil-text p {
+    color: #475569;
+    font-size: 0.98rem;
+    margin-bottom: 16px;
+}
+
+.profil-text .btn {
+    margin-top: 10px;
+}
+
+/* =========================================
+   GALERI (.koleksi)
+   ========================================= */
+.koleksi {
+    background-color: #f8fafc;
+}
+
+.koleksi-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 28px;
+}
+
+.buku {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    height: 290px;
+    box-shadow: 0 8px 20px rgba(15, 23, 42, 0.1);
+}
+
+.buku img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.buku:hover img {
+    transform: scale(1.05);
+}
+
+.buku::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.9) 10%, rgba(15, 23, 42, 0.1) 65%);
+}
+
+.buku h3 {
+    position: absolute;
+    bottom: 46px;
+    left: 24px;
+    right: 24px;
+    z-index: 2;
+    color: #ffffff;
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.buku p {
+    position: absolute;
+    bottom: 20px;
+    left: 24px;
+    right: 24px;
+    z-index: 2;
+    color: #cbd5e1;
+    font-size: 0.9rem;
+}
+
+/* =========================================
+   PRODUK (.fasilitas)
+   ========================================= */
+.fasilitas {
+    background-color: #ffffff;
+}
+
+.fasilitas-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+}
+
+.fasilitas-card {
+    background-color: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 28px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.fasilitas-card:hover {
+    transform: translateY(-4px);
+    border-color: #f97316;
+}
+
+.fasilitas-card span {
+    font-size: 2rem;
+    background-color: #ffedd5;
+    width: 52px;
+    height: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    margin-bottom: 16px;
+}
+
+.fasilitas-card h3 {
+    font-size: 1.15rem;
+    color: #0f172a;
+    margin-bottom: 8px;
+}
+
+.fasilitas-card p {
+    font-size: 0.92rem;
+    color: #64748b;
+}
+
+/* =========================================
+   JAM OPERASIONAL (.jam)
+   ========================================= */
+.jam {
+    background-color: #f8fafc;
+    text-align: center;
+}
+
+.jam h2 {
+    margin-bottom: 36px;
+}
+
+.jam-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    max-width: 920px;
+    margin: 0 auto 28px auto;
+}
+
+.jam-container div {
+    background-color: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-top: 4px solid #f97316;
+    border-radius: 12px;
+    padding: 24px 20px;
+    box-shadow: 0 4px 12px rgba(15, 23, 42, 0.03);
+}
+
+.jam-container h3 {
+    color: #0f172a;
+    font-size: 1.1rem;
+    margin-bottom: 6px;
+}
+
+.jam-container p {
+    color: #f97316;
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.jam .catatan {
+    color: #64748b;
+    font-size: 0.95rem;
+}
+
+/* =========================================
+   KONTAK (.kontak)
+   ========================================= */
+.kontak {
+    background-color: #ffffff;
+    text-align: center;
+}
+
+.kontak h2 {
+    margin-bottom: 12px;
+}
+
+.kontak p {
+    color: #475569;
+    font-size: 1rem;
+    margin-bottom: 8px;
+}
+
+.kontak p:first-of-type {
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 16px;
+}
+
+.kontak .btn {
+    margin-top: 22px;
+}
+
+/* =========================================
+   FOOTER
+   ========================================= */
+footer {
+    background-color: #0f172a;
+    color: #94a3b8;
+    text-align: center;
+    padding: 42px 8% 24px 8%;
+}
+
+footer h3 {
+    color: #ffffff;
+    font-size: 1.3rem;
+    letter-spacing: 1px;
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 0.92rem;
+    margin-bottom: 20px;
+}
+
+footer .copyright {
+    font-size: 0.82rem;
+    color: #64748b;
+    border-top: 1px solid #1e293b;
+    padding-top: 18px;
+    margin-bottom: 0;
+}
+
+/* =========================================
+   RESPONSIVE (MOBILE & TABLET)
+   ========================================= */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 14px;
+        padding: 16px 5%;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px;
+    }
+
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .profil {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .profil-image img {
+        height: 260px;
+    }
+
+    section {
+        padding: 55px 5%;
+    }
+}
